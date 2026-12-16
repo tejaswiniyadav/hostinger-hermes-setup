@@ -1,7 +1,5 @@
 # Hermes Agent + SenseNova (Hostinger VPS, Docker)
 
-📺 **Video walkthrough:** https://youtu.be/cFyi5Kx_abA
-
 This guide connects Hermes Agent, running in Docker on a Hostinger VPS, to the SenseNova API as a custom provider. It also fixes the error you get as soon as Hermes uses a tool:
 
 ```
